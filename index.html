@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nidhi | Personal Portfolio</title>
+    <meta name="description"
+        content="Personal portfolio of Nidhi, B.Tech CSE student specializing in Web Development and Machine Learning.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Theme Switcher (CSS Checkbox Hack) -->
+    <input type="checkbox" id="theme-toggle" class="theme-toggle-input">
+
+    <div class="page-wrapper">
+        <!-- Floating Elements for Background -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+
+        <!-- Header & Navigation -->
+        <header>
+            <div class="container header-container">
+                <a href="#" class="logo">Nidhi<span>.</span></a>
+
+                <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+                <label for="nav-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#education">Journey</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                    <div class="theme-switch-wrapper">
+                        <label for="theme-toggle" class="theme-switch-label">
+                            <span class="icon-sun">☀️</span>
+                            <span class="icon-moon">🌙</span>
+                        </label>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <!-- Hero Section -->
+            <section id="hero" class="hero">
+                <div class="container hero-container">
+                    <div class="hero-content">
+                        <h2 class="greeting">Hello, I'm</h2>
+                        <h1 class="name">Nidhi</h1>
+                        <div class="typing-container">
+                            <span class="typing-text">B.Tech CSE Student</span><span class="cursor">|</span>
+                        </div>
+                        <p class="description">
+                            Passionate about Web Development, Machine Learning, and problem-solving. Currently preparing
+                            for GATE while building innovative digital experiences.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="#contact" class="btn btn-primary">Contact Me</a>
+                            <a href="#resume" class="btn btn-secondary">View Resume</a>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/ns18122023" target="_blank" class="social-icon" title="LinkedIn">Li</a>
+                            <a href="https://github.com/ns18122023-code" target="_blank" class="social-icon" title="GitHub">Gh</a>
+                            <a href="https://twitter.com/ns18122023" target="_blank" class="social-icon" title="Twitter">Tw</a>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-glow"></div>
+                        <img src="images/img.jpeg" alt="Nidhi" class="hero-image">
+                        <div class="easter-egg-popup glass-card">
+                            <h4>👋 Hello Visitor!</h4>
+                            <p>Thank you for visiting my portfolio.</p>
+                            <p>I hope you enjoy exploring my projects and journey.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <div class="container">
+                    <h2 class="section-title">About <span>Me</span></h2>
+                    <div class="about-content grid-2">
+                        <div class="about-text glass-card">
+                            <h3>Professional Introduction</h3>
+                            <p>I am a dedicated Computer Science Engineering student with a strong foundation in modern
+                                web technologies and machine learning. My academic journey has been fueled by a profound
+                                curiosity for how things work and a desire to build solutions that make a difference.
+                            </p>
+                            <p>My career objective is to leverage my skills in software development to tackle complex
+                                challenges, continuously learn, and contribute to cutting-edge technological
+                                advancements.</p>
+                        </div>
+                        <div class="about-stats grid-2">
+                            <div class="stat-card glass-card">
+                                <h4>Interests</h4>
+                                <ul>
+                                    <li>Web Development</li>
+                                    <li>Machine Learning</li>
+                                    <li>GATE Preparation</li>
+                                </ul>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <h4>Hobbies</h4>
+                                <ul>
+                                    <li>Competitive Coding</li>
+                                    <li>Exploring AI Models</li>
+                                    <li>Open Source Contributions</li>
+                                    <li>Reading Tech Blogs</li>
+                                    <li>Graphic Design & UI/UX</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why Hire Me Section -->
+            <section id="why-hire-me" class="section">
+                <div class="container">
+                    <h2 class="section-title">Why <span>Hire Me?</span></h2>
+                    <div class="hire-grid">
+                        <div class="hire-card glass-card">
+                            <div class="hire-icon">🚀</div>
+                            <h3>Fast Learner</h3>
+                            <p>Quick to grasp new technologies and frameworks, applying them efficiently to solve real-world problems.</p>
+                        </div>
+                        <div class="hire-card glass-card">
+                            <div class="hire-icon">🧩</div>
+                            <h3>Problem Solver</h3>
+                            <p>Strong analytical skills honed through 200+ competitive programming challenges.</p>
+                        </div>
+                        <div class="hire-card glass-card">
+                            <div class="hire-icon">🤝</div>
+                            <h3>Team Player</h3>
+                            <p>Excellent collaborator, open to feedback, and always ready to support team objectives.</p>
+                        </div>
+                        <div class="hire-card glass-card">
+                            <div class="hire-icon">🔄</div>
+                            <h3>Adaptable</h3>
+                            <p>Thrives in dynamic environments and easily adjusts to shifting priorities and project scopes.</p>
+                        </div>
+                        <div class="hire-card glass-card">
+                            <div class="hire-icon">📚</div>
+                            <h3>Continuous Learner</h3>
+                            <p>Dedicated to self-improvement through constant learning of advanced concepts and industry trends.</p>
+                        </div>
+                        <div class="hire-card glass-card">
+                            <div class="hire-icon">🎯</div>
+                            <h3>Goal Oriented</h3>
+                            <p>Focused on delivering high-quality, impactful digital solutions that meet both user and business needs.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section">
+                <div class="container">
+                    <h2 class="section-title">My <span>Skills</span></h2>
+                    <div class="skills-grid">
+                        <div class="skill-category glass-card">
+                            <h3>Programming Languages</h3>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-line"><span class="python"></span></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-line"><span class="javascript"></span></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>C++</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-line"><span class="cpp"></span></div>
+                            </div>
+                        </div>
+                        <div class="skill-category glass-card">
+                            <h3>Frontend & Web Tech</h3>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>HTML5 & CSS3</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-line"><span class="htmlcss"></span></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>React.js</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-line"><span class="react"></span></div>
+                            </div>
+                        </div>
+                        <div class="skill-category glass-card">
+                            <h3>Tools & Technologies</h3>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>Machine Learning</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-line"><span class="ml"></span></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span>Git & GitHub</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-line"><span class="git"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Languages Known Section -->
+            <section id="languages" class="section">
+                <div class="container">
+                    <h2 class="section-title">Languages <span>Known</span></h2>
+                    <div class="languages-grid">
+                        <div class="language-card glass-card">
+                            <h3>English</h3>
+                            <div class="lang-level">Professional Working Proficiency</div>
+                            <div class="progress-line"><span class="lang-english"></span></div>
+                        </div>
+                        <div class="language-card glass-card">
+                            <h3>Hindi</h3>
+                            <div class="lang-level">Native / Bilingual Proficiency</div>
+                            <div class="progress-line"><span class="lang-hindi"></span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Case Study Section -->
+            <section id="case-studies" class="section">
+                <div class="container">
+                    <h2 class="section-title">Project <span>Case Studies</span></h2>
+                    
+                    <div class="cs-tabs">
+                        <input type="radio" id="cs-close" name="cs-selector" class="cs-radio" hidden checked>
+                        <input type="radio" id="cs-chroma" name="cs-selector" class="cs-radio" hidden>
+                        <input type="radio" id="cs-smart" name="cs-selector" class="cs-radio" hidden>
+                        <input type="radio" id="cs-gate" name="cs-selector" class="cs-radio" hidden>
+                        
+                        <div class="cs-options">
+                            <label for="cs-chroma" class="btn btn-outline cs-label">ChromaRevive AI</label>
+                            <label for="cs-smart" class="btn btn-outline cs-label">Smart AI Tutor</label>
+                            <label for="cs-gate" class="btn btn-outline cs-label">GATE Tracker</label>
+                            <label for="cs-close" class="btn btn-outline cs-label close-btn">Hide Case Study</label>
+                        </div>
+
+                        <div class="cs-content-wrapper">
+                            <!-- Chroma Case Study -->
+                            <div class="case-study-container glass-card" id="content-chroma">
+                                <div class="case-study-image">
+                                    <div class="spotlight-overlay"></div>
+                                    <img src="images/chroma.png" alt="ChromaRevive AI">
+                                </div>
+                                <div class="case-study-content">
+                                    <h3>ChromaRevive AI Studio</h3>
+                                    <div class="case-section">
+                                        <h4>Problem</h4>
+                                        <p>High-quality restoration of archival black-and-white photos is time-consuming and requires expensive software and manual expertise.</p>
+                                    </div>
+                                    <div class="case-section">
+                                        <h4>Solution</h4>
+                                        <p>Developed a deep-learning powered web application that automates colorization and resolution enhancement in seconds.</p>
+                                    </div>
+                                    <div class="case-section tech-stack-case">
+                                        <h4>Technologies Used</h4>
+                                        <span>Python</span><span>Flask</span><span>Deep Learning</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Smart Case Study -->
+                            <div class="case-study-container glass-card" id="content-smart">
+                                <div class="case-study-image">
+                                    <div class="spotlight-overlay"></div>
+                                    <img src="images/smart_ai.png" alt="Smart AI Tutor">
+                                </div>
+                                <div class="case-study-content">
+                                    <h3>Smart AI Tutor</h3>
+                                    <div class="case-section">
+                                        <h4>Problem</h4>
+                                        <p>Students learn at different paces, but traditional platforms offer a rigid, one-size-fits-all curriculum.</p>
+                                    </div>
+                                    <div class="case-section">
+                                        <h4>Solution</h4>
+                                        <p>Built an intelligent tutoring system that utilizes machine learning models to adapt the curriculum dynamically to the student's mastery level.</p>
+                                    </div>
+                                    <div class="case-section tech-stack-case">
+                                        <h4>Technologies Used</h4>
+                                        <span>Python</span><span>Scikit-Learn</span><span>Pandas</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- GATE Case Study -->
+                            <div class="case-study-container glass-card" id="content-gate">
+                                <div class="case-study-image">
+                                    <div class="spotlight-overlay"></div>
+                                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="GATE Preparation Tracker">
+                                </div>
+                                <div class="case-study-content">
+                                    <h3>GATE Preparation Tracker</h3>
+                                    <div class="case-section">
+                                        <h4>Problem</h4>
+                                        <p>GATE aspirants struggle to track their vast syllabus completion, mock test performance, and revision schedules across multiple subjects efficiently.</p>
+                                    </div>
+                                    <div class="case-section">
+                                        <h4>Solution</h4>
+                                        <p>Developed a comprehensive dashboard that centralizes syllabus tracking, provides visual progress indicators, and helps organize study goals systematically.</p>
+                                    </div>
+                                    <div class="case-section tech-stack-case">
+                                        <h4>Technologies Used</h4>
+                                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="section">
+                <div class="container">
+                    <h2 class="section-title">Featured <span>Projects</span></h2>
+
+                    <!-- CSS Radio Buttons for Filtering -->
+                    <div class="project-filters">
+                        <input type="radio" id="filter-all" name="project-filter" checked>
+                        <label for="filter-all" class="filter-btn">All</label>
+
+                        <input type="radio" id="filter-web" name="project-filter">
+                        <label for="filter-web" class="filter-btn">Web Dev</label>
+
+                        <input type="radio" id="filter-ml" name="project-filter">
+                        <label for="filter-ml" class="filter-btn">AI/ML</label>
+
+                        <div class="projects-grid">
+                            <!-- Project 1 -->
+                            <div class="project-card ml">
+                                <div class="project-inner">
+                                    <div class="project-front">
+                                        <img src="images/chroma.png"
+                                            alt="ChromaRevive AI">
+                                        <div class="project-info-basic">
+                                            <h3>ChromaRevive AI</h3>
+                                            <p>AI/ML Studio</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-back">
+                                        <h3>ChromaRevive AI Studio</h3>
+                                        <p>An advanced multimodal AI system for high-fidelity image restoration and black-and-white photo colorization.</p>
+                                        <div class="tech-stack">
+                                            <span>Python</span>
+                                            <span>Deep Learning</span>
+                                        </div>
+                                        <a href="https://github.com/ns18122023-code/chroma-revive-ai" target="_blank" class="btn btn-sm">View Project</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Project 2 -->
+                            <div class="project-card ml">
+                                <div class="project-inner">
+                                    <div class="project-front">
+                                        <img src="images/smart_ai.png"
+                                            alt="Smart AI Tutor">
+                                        <div class="project-info-basic">
+                                            <h3>Smart AI Tutor</h3>
+                                            <p>Machine Learning</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-back">
+                                        <h3>Smart AI Tutor</h3>
+                                        <p>An intelligent tutoring system utilizing machine learning to adapt to student
+                                            learning paces and provide personalized curriculum recommendations.</p>
+                                        <div class="tech-stack">
+                                            <span>Python</span>
+                                            <span>ML Models</span>
+                                        </div>
+                                        <a href="https://github.com/ns18122023-code/smart-ai-tutor" target="_blank" class="btn btn-sm">View Project</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Project 3 -->
+                            <div class="project-card web">
+                                <div class="project-inner">
+                                    <div class="project-front">
+                                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80"
+                                            alt="CSS Playground">
+                                        <div class="project-info-basic">
+                                            <h3>CSS Playground</h3>
+                                            <p>Web Development</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-back">
+                                        <h3>CSS Advanced Playground</h3>
+                                        <p>An interactive educational environment to visualize and practice core CSS concepts including pseudo-classes and 3D transforms.</p>
+                                        <div class="tech-stack">
+                                            <span>HTML5</span>
+                                            <span>Advanced CSS</span>
+                                        </div>
+                                        <a href="../css-playground/index.html" target="_blank" class="btn btn-sm">View Project</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Project 4 -->
+                            <div class="project-card web">
+                                <div class="project-inner">
+                                    <div class="project-front">
+                                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80"
+                                            alt="Notes Calculator">
+                                        <div class="project-info-basic">
+                                            <h3>Notes Calculator</h3>
+                                            <p>Algorithms / Problem Solving</p>
+                                        </div>
+                                    </div>
+                                    <div class="project-back">
+                                        <h3>Minimum Notes Calculator</h3>
+                                        <p>A python script calculating the optimal minimum number of currency denominations to reach a specific target sum.</p>
+                                        <div class="tech-stack">
+                                            <span>Python</span>
+                                            <span>Algorithms</span>
+                                        </div>
+                                        <a href="../problem-solving/day3.py" target="_blank" class="btn btn-sm">View Project</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education & Journey Timeline -->
+            <section id="education" class="section">
+                <div class="container">
+                    <h2 class="section-title">Academic <span>Journey</span></h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>B.Tech Computer Science Engineering</h3>
+                                <h4>University Name</h4>
+                                <p class="date">Present</p>
+                                <p>Specializing in modern technologies, web development, and machine learning.
+                                    Consistently maintaining high academic standards and engaging in technical projects.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>12th Grade (CBSE Board)</h3>
+                                <h4>M.D. SR. SEC. SCHOOL, Staundi Karnal</h4>
+                                <p class="date">CGPA: 91.2</p>
+                                <p>Completed senior secondary education with a strong focus on science and mathematics,
+                                    building the foundation for an engineering career.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>10th Grade (CBSE Board)</h3>
+                                <h4>M.D. SR. SEC. SCHOOL, Staundi Karnal</h4>
+                                <p class="date">CGPA: 83.6</p>
+                                <p>Developed initial analytical and problem-solving skills, participating in various
+                                    academic extracurricular activities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Achievements & Stats Section -->
+            <section id="achievements" class="section">
+                <div class="container">
+                    <h2 class="section-title">My <span>Achievements</span></h2>
+                    <div class="stats-grid">
+                        <div class="stat-box glass-card">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-text">Projects Completed</div>
+                        </div>
+                        <div class="stat-box glass-card">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-text">Technologies Learned</div>
+                        </div>
+                        <div class="stat-box glass-card">
+                            <div class="stat-number">200+</div>
+                            <div class="stat-text">Coding Problems Solved</div>
+                        </div>
+                        <div class="stat-box glass-card">
+                            <div class="stat-number">3</div>
+                            <div class="stat-text">Certifications Earned</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials & Certificates Slider -->
+            <section id="testimonials" class="section">
+                <div class="container">
+                    <h2 class="section-title">Certificates & <span>Testimonials</span></h2>
+
+                    <div class="slider-container glass-card">
+                        <div class="slider-track">
+                            <div class="slide">
+                                <h3>Machine Learning Certification</h3>
+                                <p>Completed advanced coursework in Machine Learning covering neural networks,
+                                    supervised, and unsupervised learning.</p>
+                            </div>
+                            <div class="slide">
+                                <h3>Web Development Bootcamp</h3>
+                                <p>Intensive program covering modern HTML, CSS, JavaScript, and responsive design
+                                    principles.</p>
+                            </div>
+                            <div class="slide">
+                                <h3>"Outstanding Problem Solver"</h3>
+                                <p>Recognized for exceptional performance in university-level algorithmic coding
+                                    challenges.</p>
+                            </div>
+                        </div>
+                        <div class="slider-nav">
+                            Scroll horizontally to view more →
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section id="faq" class="section">
+                <div class="container">
+                    <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+                    <div class="faq-container">
+                        <details class="glass-card">
+                            <summary>What are your core technical skills?</summary>
+                            <div class="faq-content">
+                                <p>My core skills include Web Development (HTML, CSS, JavaScript) and Machine Learning
+                                    (Python, Scikit-learn). I am also proficient in C++ and continuously expanding my
+                                    toolset.</p>
+                            </div>
+                        </details>
+                        <details class="glass-card">
+                            <summary>Are you currently open to job opportunities?</summary>
+                            <div class="faq-content">
+                                <p>Yes, I am actively looking for internship and full-time opportunities in Web
+                                    Development and Software Engineering where I can apply my skills and grow.</p>
+                            </div>
+                        </details>
+                        <details class="glass-card">
+                            <summary>What is your approach to problem-solving?</summary>
+                            <div class="faq-content">
+                                <p>I believe in breaking down complex problems into smaller, manageable components. I
+                                    emphasize strong foundational logic, proper planning, and writing clean, scalable
+                                    code.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resume Preview Section -->
+            <section id="resume" class="section">
+                <div class="container">
+                    <h2 class="section-title">My <span>Resume</span></h2>
+                    <div class="real-resume-doc">
+                        <div class="doc-header">
+                            <h1>NIDHI</h1>
+                            <p>Karnal, Haryana, India | +91 70156 59967 | ns18122023@gmail.com</p>
+                            <p><a href="https://linkedin.com/in/ns18122023" target="_blank">LinkedIn</a> | <a href="https://github.com/ns18122023-code" target="_blank">GitHub</a></p>
+                        </div>
+                        
+                        <div class="doc-section">
+                            <h2>EDUCATION</h2>
+                            <div class="doc-item">
+                                <div class="doc-item-header">
+                                    <strong>B.Tech Computer Science Engineering</strong>
+                                    <span>2022 - Present</span>
+                                </div>
+                                <p>University Name</p>
+                                <ul>
+                                    <li>Focusing on Web Development, Algorithms, and Machine Learning.</li>
+                                    <li>Maintaining a strong academic record while actively participating in coding clubs and hackathons.</li>
+                                </ul>
+                            </div>
+                            <div class="doc-item">
+                                <div class="doc-item-header">
+                                    <strong>12th Grade (CBSE Board)</strong>
+                                    <span>2022</span>
+                                </div>
+                                <p>M.D. SR. SEC. SCHOOL, Staundi Karnal</p>
+                                <ul>
+                                    <li>Graduated with an outstanding 91.2% aggregate in the Science stream.</li>
+                                </ul>
+                            </div>
+                            <div class="doc-item">
+                                <div class="doc-item-header">
+                                    <strong>10th Grade (CBSE Board)</strong>
+                                    <span>2020</span>
+                                </div>
+                                <p>M.D. SR. SEC. SCHOOL, Staundi Karnal</p>
+                                <ul>
+                                    <li>Achieved an 83.6% aggregate with strong foundational scores in Mathematics and Science.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="doc-section">
+                            <h2>TECHNICAL SKILLS</h2>
+                            <ul>
+                                <li><strong>Languages:</strong> Python, C++, JavaScript (ES6+), HTML5, CSS3, SQL.</li>
+                                <li><strong>Frameworks & Libraries:</strong> React.js, Node.js, Flask, Scikit-learn, Pandas, NumPy, Bootstrap.</li>
+                                <li><strong>Tools & Platforms:</strong> Git, GitHub, VS Code, Figma, Jupyter Notebook.</li>
+                                <li><strong>Core Concepts:</strong> Object-Oriented Programming (OOP), Data Structures & Algorithms, Machine Learning Basics.</li>
+                            </ul>
+                        </div>
+
+                        <div class="doc-section">
+                            <h2>PROJECTS</h2>
+                            <div class="doc-item">
+                                <div class="doc-item-header">
+                                    <strong>ChromaRevive AI Studio</strong>
+                                    <span>Python, Flask, Deep Learning</span>
+                                </div>
+                                <ul>
+                                    <li>Engineered an advanced multimodal AI system for high-fidelity image restoration and colorization of old black-and-white photos.</li>
+                                    <li>Implemented a robust backend processing pipeline to handle large image files without loss of quality.</li>
+                                </ul>
+                            </div>
+                            <div class="doc-item">
+                                <div class="doc-item-header">
+                                    <strong>Smart AI Tutor</strong>
+                                    <span>Python, Machine Learning</span>
+                                </div>
+                                <ul>
+                                    <li>Developed an intelligent tutoring system that utilizes machine learning algorithms to adapt dynamically to student learning paces.</li>
+                                    <li>Integrated a data analytics dashboard to provide personalized curriculum recommendations and track academic progress.</li>
+                                </ul>
+                            </div>
+                            <div class="doc-item">
+                                <div class="doc-item-header">
+                                    <strong>GATE Preparation Tracker</strong>
+                                    <span>HTML/CSS, Python</span>
+                                </div>
+                                <ul>
+                                    <li>Built a comprehensive tracking tool for GATE aspirants to systematically monitor syllabus completion and mock test scores.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="doc-section">
+                            <h2>CERTIFICATIONS & ACHIEVEMENTS</h2>
+                            <ul>
+                                <li><strong>Machine Learning Specialization:</strong> Completed advanced coursework covering neural networks and supervised learning.</li>
+                                <li><strong>Full-Stack Web Development Bootcamp:</strong> Intensive training in building modern, responsive, and data-driven web applications.</li>
+                                <li><strong>Competitive Programming:</strong> Solved 200+ algorithmic coding challenges across multiple platforms.</li>
+                            </ul>
+                        </div>
+
+                        <div class="download-container">
+                            <a href="images/Nidhi_Resume.pdf" download="Nidhi_Resume.pdf" class="btn btn-primary">Download PDF Version</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Blog Preview Section -->
+            <section id="blog" class="section">
+                <div class="container">
+                    <h2 class="section-title">Latest <span>Articles</span></h2>
+                    <div class="blog-grid">
+                        <div class="blog-card glass-card">
+                            <div class="blog-image">
+                                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="GATE Tracker">
+                            </div>
+                            <div class="blog-content">
+                                <h3>How I Built My GATE Preparation Tracker</h3>
+                                <p>A deep dive into the challenges of tracking syllabus completion and how I solved it using modern web technologies.</p>
+                                <details class="read-more-details">
+                                    <summary class="btn btn-sm btn-outline">Read More</summary>
+                                    <div class="full-article">
+                                        <p>In this article, I discuss the core architecture of the GATE tracker. I detail how I structured the syllabus data, implemented visual progress indicators using pure CSS, and managed complex state without relying on heavy frontend frameworks. The key takeaway was understanding the importance of user-centric design when building productivity tools.</p>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                        <div class="blog-card glass-card">
+                            <div class="blog-image">
+                                <img src="https://images.unsplash.com/photo-1555949963-aa79dcee57d5?auto=format&fit=crop&w=600&q=80" alt="Machine Learning">
+                            </div>
+                            <div class="blog-content">
+                                <h3>My Journey Into Machine Learning</h3>
+                                <p>From basic algorithms to building the ChromaRevive AI Studio. Here's what I learned along the way.</p>
+                                <details class="read-more-details">
+                                    <summary class="btn btn-sm btn-outline">Read More</summary>
+                                    <div class="full-article">
+                                        <p>Transitioning from web development to machine learning was challenging but rewarding. I started with foundational statistics and Python libraries like Scikit-Learn. Eventually, I was able to build an advanced multimodal AI system for high-fidelity image restoration, understanding the intricacies of deep learning pipelines.</p>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                        <div class="blog-card glass-card">
+                            <div class="blog-image">
+                                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Web Development">
+                            </div>
+                            <div class="blog-content">
+                                <h3>Learning Web Development as a CSE Student</h3>
+                                <p>Balancing academic coursework with practical frontend engineering skills.</p>
+                                <details class="read-more-details">
+                                    <summary class="btn btn-sm btn-outline">Read More</summary>
+                                    <div class="full-article">
+                                        <p>University coursework provides excellent theoretical foundations, but practical software engineering requires building real things. In this post, I share how I managed my time between competitive programming, university exams, and mastering modern HTML/CSS/JS to build professional-grade applications.</p>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Collaboration Section -->
+            <section id="collaboration" class="section">
+                <div class="container">
+                    <h2 class="section-title">Let's Build Something <span>Amazing Together</span></h2>
+                    <div class="collab-grid">
+                        <div class="collab-card glass-card">
+                            <div class="collab-icon">🏢</div>
+                            <h3>Internships</h3>
+                        </div>
+                        <div class="collab-card glass-card">
+                            <div class="collab-icon">🌍</div>
+                            <h3>Open Source</h3>
+                        </div>
+                        <div class="collab-card glass-card">
+                            <div class="collab-icon">👥</div>
+                            <h3>Team Collabs</h3>
+                        </div>
+                        <div class="collab-card glass-card">
+                            <div class="collab-icon">🔬</div>
+                            <h3>Research</h3>
+                        </div>
+                        <div class="collab-card glass-card">
+                            <div class="collab-icon">💻</div>
+                            <h3>Freelance</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section">
+                <div class="container">
+                    <h2 class="section-title">Get in <span>Touch</span></h2>
+                    <div class="contact-grid">
+                        <div class="contact-info">
+                            <div class="contact-card glass-card">
+                                <div class="icon">📧</div>
+                                <h4>Email</h4>
+                                <p>ns18122023@gmail.com</p>
+                            </div>
+                            <div class="contact-card glass-card">
+                                <div class="icon">📱</div>
+                                <h4>Phone</h4>
+                                <p>+91 70156 59967</p>
+                            </div>
+                            <div class="contact-card glass-card">
+                                <div class="icon">📍</div>
+                                <h4>Location</h4>
+                                <p>Karnal, Haryana, India</p>
+                            </div>
+                        </div>
+                        <form action="https://formsubmit.co/ns18122023@gmail.com" method="POST" class="contact-form glass-card">
+                            <input type="hidden" name="_subject" value="New message from portfolio!">
+                            <div class="input-group">
+                                <input type="text" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="input-group">
+                                <input type="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="input-group">
+                                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+            <!-- Favorite Quote Section -->
+            <section id="quote" class="section">
+                <div class="container">
+                    <div class="quote-container glass-card">
+                        <div class="quote-icon">"</div>
+                        <h2 class="quote-text">Success is the sum of small efforts repeated day in and day out.</h2>
+                        <div class="quote-author">- Robert Collier</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container footer-container">
+                <div class="footer-logo">Nidhi<span>.</span></div>
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://linkedin.com/in/ns18122023" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/ns18122023-code" target="_blank">GitHub</a>
+                </div>
+                <p class="copyright">&copy; 2026 Nidhi. All rights reserved.</p>
+            </div>
+            <a href="#hero" class="back-to-top">↑</a>
+        </footer>
+    </div>
+</body>
+
+</html>
